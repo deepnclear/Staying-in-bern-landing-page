@@ -1,197 +1,285 @@
-# Staying in Bern Landing Page
+# Staying in Bern - Community Landing Page
 
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=flat&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**🌐 Live Site:** [https://staying-in-bern-qhxsngo88-stayinginberns-projects.vercel.app](https://staying-in-bern-qhxsngo88-stayinginberns-projects.vercel.app)
+**🌐 Live Site:** [https://staying-in-bern.vercel.app](https://staying-in-bern.vercel.app)
 
-A vibrant community hub in Bern where locals and international volunteers come together to socialize, connect, and build lasting friendships through shared experiences.
+A modern, accessible, and multilingual landing page built for Staying in Bern—a community organization in Switzerland connecting locals with international volunteers through cultural exchange and meaningful experiences.
 
-## 🌟 About
+![Staying in Bern Hero Section](./docs/screenshot-hero.png)
 
-**Staying in Bern** is a community-driven platform that bridges the gap between Bern-based locals and international volunteers. Our mission is to create authentic connections through active socializing, cultural exchange, and shared experiences in the beautiful city of Bern, Switzerland.
+## 🌟 Project Overview
+
+Delivered as **pro bono work** for a non-profit community organization, this project demonstrates professional-grade web development with a focus on accessibility, internationalization, and code quality.
 
 ### Key Features
 
-- **Multilingual Support**: Available in English, German, and Spanish
-- **Community Focused**: Connect locals with volunteers for authentic experiences
-- **Event-Driven**: Regular social gatherings and cultural activities
-- **Inclusive Platform**: Welcoming environment for diverse communities
-- **Mobile Responsive**: Seamless experience across all devices
+- 🌍 **Multilingual Support** - English, German, and Spanish with automatic browser language detection
+- ♿ **WCAG 2.1 AA Accessible** - Keyboard navigation, screen reader support, focus management
+- 🎨 **Modern Design** - Responsive, mobile-first UI built with Tailwind CSS 4
+- 🚀 **Performance Optimized** - Next.js Image optimization, code splitting, lazy loading
+- 🔍 **SEO Ready** - Comprehensive metadata, JSON-LD structured data, sitemap
+- ✅ **Thoroughly Tested** - 49 automated tests (unit, component, and E2E)
+- 📱 **Fully Responsive** - Optimized for all devices and screen sizes
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
-### Core Framework
-- **Next.js 14.2** - React framework with App Router
-- **React 18** - UI library
-- **TypeScript 5** - Type-safe JavaScript
+### Core
+
+- **[Next.js 14](https://nextjs.org/)** - React framework with App Router
+- **[TypeScript](https://www.typescriptlang.org/)** - Type-safe JavaScript
+- **[React 18](https://react.dev/)** - UI library with modern hooks
 
 ### Styling & UI
-- **Tailwind CSS 4.1** - Utility-first CSS framework
-- **Tailwind CSS Animate** - Animation utilities
-- **Radix UI** - Accessible component primitives
-- **Lucide React** - Beautiful icon library
-- **Geist Font** - Modern typeface by Vercel
+
+- **[Tailwind CSS 4](https://tailwindcss.com/)** - Utility-first CSS framework
+- **[Radix UI](https://www.radix-ui.com/)** - Accessible component primitives
+- **[Lucide React](https://lucide.dev/)** - Beautiful icon library
+- **[Geist Font](https://vercel.com/font)** - Modern typeface by Vercel
 
 ### Internationalization
-- **i18next** - Internationalization framework
-- **react-i18next** - React bindings for i18next
-- **i18next-browser-languagedetector** - Language detection
 
-### Developer Experience
-- **PostCSS** - CSS transformation
-- **Autoprefixer** - CSS vendor prefixing
-- **Class Variance Authority** - Component variant styling
-- **clsx & tailwind-merge** - Conditional class management
+- **[i18next](https://www.i18next.com/)** - Internationalization framework
+- **[react-i18next](https://react.i18next.com/)** - React bindings for i18next
+- **[i18next-browser-languagedetector](https://github.com/i18next/i18next-browser-languageDetector)** - Automatic language detection
 
-### Analytics & Performance
-- **Vercel Analytics** - Web analytics and insights
+### Testing
+
+- **[Vitest](https://vitest.dev/)** - Fast unit testing framework
+- **[React Testing Library](https://testing-library.com/react)** - Component testing
+- **[Playwright](https://playwright.dev/)** - End-to-end browser testing
+
+### Analytics & Deployment
+
+- **[Vercel Analytics](https://vercel.com/analytics)** - Web analytics and insights
+- **[Vercel](https://vercel.com/)** - Deployment and hosting platform
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- **Node.js** 18.x or higher
-- **npm** or **yarn** package manager
+- Node.js 18.x or higher
+- npm or yarn package manager
 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/deepnclear/Staying-in-bern-landing-page.git
-   cd staying-in-bern
+   cd Staying-in-bern-landing-page
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
-   # or
-   yarn install
    ```
 
 3. **Run the development server**
+
    ```bash
    npm run dev
-   # or
-   yarn dev
    ```
 
 4. **Open your browser**
 
-   Navigate to [http://localhost:3000](http://localhost:3000) to see the application.
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-### Build for Production
-
-```bash
-npm run build
-npm start
-```
-
-### Linting
+### Available Scripts
 
 ```bash
-npm run lint
+npm run dev          # Start development server
+npm run build        # Build for production
+npm start            # Start production server
+npm run lint         # Lint code with ESLint
+npm run test         # Run unit tests
+npm run test:e2e     # Run end-to-end tests (requires dev server)
 ```
 
 ## 📁 Project Structure
 
 ```
 staying-in-bern/
-├── app/                      # Next.js App Router pages
-│   ├── page.tsx             # Home page
-│   ├── layout.tsx           # Root layout
-│   ├── not-found.tsx        # 404 page
-│   ├── privacy/             # Privacy policy page
-│   ├── terms/               # Terms of service page
-│   ├── cookies/             # Cookie policy page
-│   └── copyright/           # Copyright notice page
-├── components/              # React components
-│   ├── ui/                  # UI primitives
-│   ├── hero-section.tsx     # Hero section
-│   ├── benefits-section.tsx # Benefits section
-│   ├── header.tsx           # Navigation header
-│   ├── footer.tsx           # Site footer
-│   ├── error-boundary.tsx   # Error handling
+├── app/                       # Next.js App Router pages
+│   ├── page.tsx              # Home page
+│   ├── layout.tsx            # Root layout with metadata
+│   ├── not-found.tsx         # Custom 404 page
+│   ├── privacy/              # Privacy policy
+│   ├── terms/                # Terms of service
+│   ├── cookies/              # Cookie policy
+│   └── copyright/            # Copyright notice
+├── components/               # React components
+│   ├── ui/                   # Reusable UI primitives
+│   ├── hero-section.tsx      # Homepage hero
+│   ├── benefits-section.tsx  # Benefits showcase
+│   ├── footer.tsx            # Site footer
+│   ├── error-boundary.tsx    # Error handling
 │   └── ...
-├── lib/                     # Utilities and configurations
-│   └── i18n/               # Internationalization
-│       ├── i18n.ts         # i18n configuration
-│       └── locales/        # Translation files
-│           ├── en.json     # English
-│           ├── de.json     # German
-│           └── es.json     # Spanish
-├── public/                  # Static assets
-└── package.json            # Project dependencies
+├── lib/                      # Utilities and configurations
+│   └── i18n/                # Internationalization
+│       ├── i18n.ts          # i18n configuration
+│       └── locales/         # Translation files
+│           ├── en.json      # English translations
+│           ├── de.json      # German translations
+│           └── es.json      # Spanish translations
+├── public/                   # Static assets
+├── tests/                    # Unit and component tests
+├── e2e/                      # End-to-end tests
+└── package.json             # Dependencies and scripts
 ```
 
-## 🌍 Supported Languages
+## ♿ Accessibility Features
 
-- **English** (en)
+This project prioritizes accessibility and follows **WCAG 2.1 Level AA** guidelines:
+
+- ✅ **Keyboard Navigation** - All interactive elements accessible via keyboard
+- ✅ **Screen Reader Support** - Proper ARIA labels, roles, and live regions
+- ✅ **Focus Management** - Visible focus indicators (3px, exceeds WCAG minimum)
+- ✅ **Touch Target Sizes** - Minimum 44x44px for all interactive elements
+- ✅ **Color Contrast** - WCAG AA compliant contrast ratios
+- ✅ **Reduced Motion Support** - Respects `prefers-reduced-motion` preference
+- ✅ **Semantic HTML** - Proper heading hierarchy and landmark regions
+- ✅ **Alt Text** - Descriptive alternative text for all images
+
+## 🌍 Internationalization
+
+The site supports three languages with automatic detection:
+
+- **English** (en) - Default
 - **German** (de) - Deutsch
 - **Spanish** (es) - Español
 
-## 🎨 Features
+Language detection uses the browser's language preference, with manual switching available via the language selector.
 
-### User Experience Enhancements
-- ✅ **Loading States** - Visual feedback for external form submissions
-- ✅ **Error Boundaries** - Graceful error handling with user-friendly messages
-- ✅ **Smooth Animations** - Mobile menu with slide-in/fade effects
-- ✅ **Custom 404 Page** - Branded error page with helpful navigation
+### Adding New Translations
 
-### Accessibility
-- ARIA labels for interactive elements
-- Semantic HTML structure
-- Keyboard navigation support
-- Screen reader compatibility
+1. Add translation files in `lib/i18n/locales/[lang].json`
+2. Update language configuration in `lib/i18n/i18n.ts`
+3. Add language option to LanguageSwitcher component
 
-### Performance
-- Optimized images with Next.js Image component
-- Code splitting and lazy loading
-- Fast page transitions
-- Vercel Analytics integration
+## ✅ Testing
+
+The project includes comprehensive test coverage:
+
+- **29 unit/component tests** (Vitest + React Testing Library)
+- **20 E2E tests** (Playwright)
+- **Total: 49 automated tests**
+
+### Running Tests
+
+```bash
+# Unit and component tests
+npm run test                    # Watch mode
+npm run test run                # Run once
+npm run test:ui                 # Interactive UI
+npm run test:coverage           # Coverage report
+
+# End-to-end tests (requires dev server running)
+npm run dev                     # Terminal 1
+npm run test:e2e               # Terminal 2
+npm run test:e2e:ui            # Interactive mode
+```
+
+See [TESTING.md](./TESTING.md) for detailed testing documentation.
+
+## 🎨 Design System
+
+### Colors
+
+- **Primary**: `oklch(0.205 0 0)` - Brand color
+- **Background**: `oklch(1 0 0)` - White
+- **Foreground**: `oklch(0.145 0 0)` - Near black
+- **Muted**: `oklch(0.556 0 0)` - Gray
+
+### Typography
+
+- **Font Family**: Geist Sans (primary), Geist Mono (monospace)
+- **Heading Scale**: 4xl → 6xl for h1, responsive sizing
+- **Body Text**: Base size with responsive scaling
+
+### Spacing
+
+- Consistent 8px grid system
+- Container max-width with responsive padding
+- Mobile-first breakpoints (sm, md, lg)
+
+## 🔍 SEO Optimization
+
+- ✅ **Meta Tags** - Comprehensive title, description, keywords
+- ✅ **Open Graph** - Social media preview cards
+- ✅ **Twitter Cards** - Optimized Twitter previews
+- ✅ **JSON-LD** - Structured data for search engines
+- ✅ **Sitemap** - Auto-generated XML sitemap
+- ✅ **Robots.txt** - Search engine directives
+- ✅ **Canonical URLs** - Prevent duplicate content
+- ✅ **Language Alternates** - Multi-language SEO
+
+## 📊 Performance
+
+Built with performance in mind:
+
+- ⚡ **Next.js Image Optimization** - Automatic image optimization and lazy loading
+- ⚡ **Code Splitting** - Automatic route-based code splitting
+- ⚡ **Font Optimization** - Self-hosted fonts with `font-display: swap`
+- ⚡ **CSS Optimization** - Purged and minified Tailwind CSS
+- ⚡ **Analytics** - Lightweight Vercel Analytics
+
+Expected Lighthouse Scores:
+
+- **Performance**: 90-100
+- **Accessibility**: 95-100
+- **Best Practices**: 90-100
+- **SEO**: 95-100
 
 ## 🤝 Contributing
 
-We welcome contributions from the community! Here's how you can help:
+While this is a delivered client project, contributions for improvements are welcome:
 
-1. **Fork the repository**
-2. **Create a feature branch**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-3. **Commit your changes**
-   ```bash
-   git commit -m 'Add some amazing feature'
-   ```
-4. **Push to the branch**
-   ```bash
-   git push origin feature/amazing-feature
-   ```
-5. **Open a Pull Request**
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ### Development Guidelines
 
-- Follow TypeScript best practices
-- Maintain existing code style
+- Maintain TypeScript strict mode
+- Follow existing code style and conventions
 - Add translations for all new user-facing text
-- Test on mobile and desktop devices
+- Write tests for new features
 - Ensure accessibility standards are met
 
 ## 📧 Contact
 
-- **Email**: hello@stayinginbern.ch
-- **Instagram**: [@stayinginbern](https://www.instagram.com/stayinginbern/)
-- **Facebook**: [Staying in Bern](https://www.facebook.com/people/Staying-in-Bern/61579405777769/)
-- **LinkedIn**: [Connect Bern](https://www.linkedin.com/company/connect-bern-staying-in-bern/about/)
-- **Meetup**: [Meetup Bern](https://www.meetup.com/meetup-bern/events/jvqxstyhcnbdc/)
+**Project Developer**: [@deepnclear](https://github.com/deepnclear)
 
-## 💝 Pro Bono Development
+**Client Organization**: Staying in Bern
+- Email: hello@stayinginbern.ch
+- Instagram: [@stayinginbern](https://www.instagram.com/stayinginbern/)
+- Facebook: [Staying in Bern](https://www.facebook.com/people/Staying-in-Bern/61579405777769/)
+- LinkedIn: [Connect Bern](https://www.linkedin.com/company/connect-bern-staying-in-bern/about/)
 
-This landing page was developed **pro bono** by [@deepnclear](https://github.com/deepnclear) to support community building and social connection in Bern. The project is a testament to the power of technology in bringing people together and fostering meaningful relationships across cultures.
+## 💝 Acknowledgments
+
+This landing page was developed **pro bono** to support community building and social connection in Bern, Switzerland. The project demonstrates the power of technology in bringing people together and fostering meaningful relationships across cultures.
+
+### Special Thanks
+
+- **Staying in Bern team** for trusting me with their digital presence
+- **Next.js team** for an incredible framework
+- **Vercel** for seamless deployment
+- **Open source community** for the amazing tools that made this possible
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-**Made with ❤️ in Switzerland**
+**Made with ❤️ and code**
 
-© 2025 Staying in Bern. All rights reserved.
+© 2025 Staying in Bern. Developed by [deepnclear](https://github.com/deepnclear)
